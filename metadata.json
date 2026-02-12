@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ICT Technician Dashboard (MyICT)",
+  "description": "A comprehensive dashboard for ICT technicians to manage equipment masterlists, preventive maintenance reports, and monitor KPIs for their assigned schools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
